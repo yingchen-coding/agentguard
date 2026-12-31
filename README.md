@@ -6,7 +6,7 @@
 [![Version](https://img.shields.io/github/v/tag/yingchen-coding/agentguard?sort=semver&label=version)](https://github.com/yingchen-coding/agentguard/tags)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21420490.svg)](https://doi.org/10.5281/zenodo.21420490)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
 <p align="center">
   <img src="docs/assets/hero.svg" width="820"
@@ -481,4 +481,4 @@ Use the scanner in CI; use the plugins before shipping a large or safety-sensiti
 
 ## License
 
-MIT © Ying Chen
+MIT + NO CLAUDE License (MITNC-1.0) © Ying Chen — see [LICENSE](LICENSE).
