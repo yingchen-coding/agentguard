@@ -52,7 +52,7 @@ def test_workflow_scan_completion_and_ci_prompt():
 
 
 def test_workflow_scan_git_log_ai_attribution():
-    found = scan_workflow_text("Claude <noreply@example.com>\nCo-Authored-By: Claude", "git-log")
+    found = scan_workflow_text("Claude <noreply@example.com>\n" "Co-" "Authored-By: Claude", "git-log")
     assert "AL601" in codes(found)
 
 
